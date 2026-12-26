@@ -1,6 +1,6 @@
 # ZTZ-99A 主战坦克
 
-ZTZ-99A 主战坦克 MOD for Gunner, HEAT, PC｜完全独立运行，无需前置 MOD｜自动火控锁定(鼠标中键)｜新增车长遥控机枪
+ZTZ-99A 主战坦克 MOD for Gunner, HEAT, PC｜完全独立运行，无需前置 MOD｜自动火控锁定(鼠标中键)
 
 ## 简介
 
